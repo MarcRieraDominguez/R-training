@@ -1,2 +1,3 @@
 Materials for the course "Information Theory applied to statistical modelling: a practical overview of model selection, multimodel inference and relative importance"
 Delivered to IMPRS students on November 2026
+The script demonstrates functions using a .txt file called "dataset.drivers.niche.breadth.2026-02-13.txt" that can be downloaded from Zenodo: https://doi.org/10.5281/zenodo.13343361
